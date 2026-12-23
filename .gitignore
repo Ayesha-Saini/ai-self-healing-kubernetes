@@ -1,0 +1,32 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+
+# IDE and OS
+.DS_Store
+.vscode/
+.idea/
+
+# Temporary files and logs
+*.log
+.pytest_cache/
+
+# Local generated data
+ml/kubernetes_metrics.csv
+ml/anomaly_results.csv
+
+# Local runtime files
+*.save
+controller/cooldown_state.json
+ml/anomaly_events.json
